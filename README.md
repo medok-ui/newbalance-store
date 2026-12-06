@@ -11,7 +11,7 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/status-%20не%20работает-red?style=flat-square" />
+  <img src="https://img.shields.io/badge/демо-по%20запросу-yellow?style=flat-square" />
   <img src="https://img.shields.io/badge/адаптив-%20есть-red?style=flat-square" />
   <img src="https://img.shields.io/badge/язык-русский-blue?style=flat-square" />
 </p>
@@ -20,13 +20,11 @@
 
 ---
 
-## <img src="https://api.iconify.design/lucide/alert-triangle.svg?color=%23D4FF00" width="20" valign="middle"/> Проект временно не работает
+## <img src="https://api.iconify.design/lucide/alert-triangle.svg?color=%23D4FF00" width="20" valign="middle"/> Если демо не работает
 
-Прямо сейчас **демо не робит**, потому что Supabase ждёт оплату за проект (бесплатный лимит/подписка вышли), и пока я не заплачу — бэкенд не отвечает.
+Проект работает на бесплатном тарифе **Supabase**, где база данных автоматически уходит в спящий режим после 7 дней бездействия (все данные при этом сохраняются).
 
-Если очень хочется посмотреть проект живьём — пишите мне в [Telegram](https://t.me/MedokDev), договоримся.
-
-И да, если я не разберусь с оплатой до **11 сентября 2027** — Supabase окончательно откажется от меня.
+Если вы зашли на сайт, а товары не грузятся или бэкенд не отвечает — просто напишите мне в Telegram: **[@MedokDev](https://t.me/MedokDev)**, и я за пару минут включу бэкенд.
 
 ---
 
@@ -127,7 +125,7 @@ ng serve
 Приложение будет доступно на `http://localhost:4200/`.
 
 > Для полноценной работы нужен настроенный проект **Supabase** (Auth, таблицы, Storage, Edge Functions `create-payment` и `get-users`) — см. `src/environments/environment.ts` и `supabase/config.toml`.
-> **Сейчас бэкенд не отвечает**, пока не оплачен Supabase (см. предупреждение в начале README).
+> Если используете демо-бэкенд и он сейчас на паузе — напишите мне в [Telegram](https://t.me/MedokDev), я его включу.
 
 ---
 
@@ -163,7 +161,7 @@ ng serve
 
 Supabase и Stripe иногда медленно отвечают в некоторых регионах — если страница долго грузится или зависает, попробуйте включить **VPN**.
 
-Но если совсем не грузится — см. предупреждение в начале README, дело не в VPN, а в оплате Supabase.
+Но если совсем не грузится и не отвечает — скорее всего, бэкенд ушёл в спящий режим из-за простоя. Напишите мне в [Telegram (@MedokDev)](https://t.me/MedokDev), и я сразу его включу.
 
 ---
 
@@ -171,8 +169,8 @@ Supabase и Stripe иногда медленно отвечают в некот�
 
 | | |
 |---|---|
-| <img src="https://api.iconify.design/lucide/x.svg?color=%23D4FF00" width="16"/> | **Сейчас проект не работает** — Supabase ждёт оплату |
-| <img src="https://api.iconify.design/lucide/check.svg?color=%23D4FF00" width="16"/> | Основной функционал магазина и админ-панели в целом стабилен (когда бэкенд оплачен) |
+| <img src="https://api.iconify.design/lucide/pause-circle.svg?color=%23D4FF00" width="16"/> | **Бэкенд может уходить в спящий режим** — бесплатный Supabase засыпает через 7 дней простоя. Если демо не работает, пишите в [Telegram](https://t.me/MedokDev) — я включу его |
+| <img src="https://api.iconify.design/lucide/check.svg?color=%23D4FF00" width="16"/> | Основной функционал магазина и админ-панели полностью стабилен |
 | <img src="https://api.iconify.design/lucide/check.svg?color=%23D4FF00" width="16"/> | Адаптивная вёрстка есть в пользовательской части магазина |
 | <img src="https://api.iconify.design/lucide/monitor.svg?color=%23D4FF00" width="16"/> | Адаптива в админ-панели не будет — это рабочий инструмент для ПК/ноутбуков, не рассчитанный на мобильные устройства |
 | <img src="https://api.iconify.design/lucide/check.svg?color=%23D4FF00" width="16"/> | Есть страница 404 для несуществующих маршрутов |
@@ -183,7 +181,7 @@ Supabase и Stripe иногда медленно отвечают в некот�
 
 ## <img src="https://api.iconify.design/lucide/mail.svg?color=%23D4FF00" width="20" valign="middle"/> Контакты
 
-По всем вопросам, багам, предложениям и если очень хочется посмотреть проект пока он лежит:
+По всем вопросам, багам, предложениям, а также если бэкенд уснул и нужно его включить:
 
 <div align="center">
 
